@@ -22,7 +22,7 @@ curl -u admin:password \
 
 or simply download it from the WebAdmin UI.
 
-## Store the backup
+# Store the backup
 
 Keep the JSON file in a safe, versioned location (e.g., a backup server, Git repository, or encrypted storage).
 
@@ -32,7 +32,7 @@ Optionally, compress it:
 gzip -c /path/to/dumpdata.json > /path/to/dumpdata.json.gz
 `````
 
-## Restore the configuration database
+# Restore the configuration database
 
 When you need to restore:
 
